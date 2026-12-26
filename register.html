@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Pangya Shadow</title>
+</head>
+
+<body>
+
+    <div class="container-fluid">
+
+        <div class="top-menu">
+
+            <div class="top-menu-logo">
+                <img src="./assets/imgs/logo-bright.png" class="top-menu-logo-resize" alt="Pangya Shadow">
+            </div>
+
+            <ul>
+                <li class="top-menu-link"><a href="/index.html">Accueil</a></li>
+                <li class="top-menu-link"><a href="/download.html">Telechargement</a></li>
+                <li class="top-menu-link"><a href="/register.html">Inscription</a></li>
+                <li class="top-menu-link"><a href="/guild.html">Guilde</a></li>
+                <li class="top-menu-link"><a href="/donate.html">Donation</a></li>
+                <li class="top-menu-link"><a href="https://discord.gg/zs93bCfzpc" target="_blank">Discord</a></li>
+            </ul>
+
+        </div>
+
+        <link rel="stylesheet" href="/assets/css/register.css">
+        <div class="top-header">
+            <div class="top-header-register">
+                <span class="top-header-title">
+                    Inscription
+                </span>
+            </div>
+        </div>
+
+
+        <div class="top-info">
+
+            <div class="top-info-box">
+                <div id="phrase-box" class="top-info-design">Chargement...</div>
+            </div>
+
+            <div class="top-box-desc">
+
+                <div class="register-title">
+                    How to create my account
+                </div>
+                <form action="register.php" method="post">
+                    <label for="userID" class="register-label">User ID</label>
+                    <input type="text" id="userID" name="userID" required="" class="register-input" placeholder="Enter yours..."><br>
+                    <label for="password" class="register-label">Password</label>
+                    <input type="password" id="password" name="password" required="" class="register-input"><br>
+                    <label for="sex" class="register-label">Sex</label>
+                    <select id="sex" name="sex" required="" class="register-sex">
+                        <option value="0">Male</option>
+                        <option value="1">Female</option>
+                    </select><br>
+                    <input type="submit" value="Register" class="register-submit">
+                </form>
+
+                <div class="register-footer">
+                    Come and have fun on Pangya Shadow !
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer class="footer">
+
+            <div class="footer-logo">
+                <img src="./assets/imgs/logo-bright.png" class="footer-logo-design" alt="Pangya Shadow">
+            </div>
+
+            <div class="footer-text">
+                <ul>
+                    <li class="footer-text-line copyright">Copyright © 2023 - 2027</li>
+                    <li class="footer-text-line pangyashadow">PangYa Shadow</li>
+                    <li class="footer-text-line allright">Tous droits réservés</li>
+                </ul>
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>

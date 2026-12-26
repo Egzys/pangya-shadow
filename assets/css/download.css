@@ -1,0 +1,196 @@
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*------------------------------------*/
+:root {
+    --yellow: #fff104;
+    --pink: #e94efc;
+    --purple: #704dfc;
+    --blue: #2e99fd;
+    --light-blue: #38f9d7;
+    --dark: #000e43;
+    --light: #eaebf8;
+    --black: #121212;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+ul,li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--light);
+}
+/*------------------------------------*/
+/* DOWNLOAD PAGE */
+/*------------------------------------*/
+body{
+    height: 120vh;
+}
+.top-info {
+    background: var(--black);
+    border: solid 2px var(--purple);
+    text-align: center;
+    width: 50%;
+    height: 65vh;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -20%;
+    /* ou transform: translate(-50%, -50%); */
+}
+
+.top-info-box{
+    width: 100%;
+    height: 5vh;
+    background: #0b0b0b;
+    border-bottom: 2px solid var(--purple);
+}
+.top-box-desc {
+    width: 100%;
+    height: 50vh;
+    margin-top: 50px;
+}
+.download-box {
+    width: 100%;
+    height: 50vh;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 8px;
+}
+.download-box-title {
+    grid-column: span 2 / span 2;
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game-team{
+    color: var(--yellow)
+}
+.download-box-download {
+    grid-row-start: 2;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 8px;
+}
+.download-box-pic {
+    grid-row-start: 2;
+}
+.download-pic-size{
+    max-width: 400px;
+}
+.download-box-config {
+    grid-column: span 2 / span 2;
+        font-family: "Gameplay";
+    letter-spacing: 2.5px;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.download-box-mini {
+    grid-row-start: 4;
+}
+.download-box-opti {
+    grid-row-start: 4;
+}
+.download-box-mini-design-1{
+    color: red;
+    font-size: 20px;
+}
+.download-box-mini-design-2{
+    color: rgb(0, 136, 255);
+    font-weight: bold;
+    font-size: 20px;
+}
+.download-box-mini-text{
+    color: var(--purple);
+    font-weight: bold;
+}
+.dl-1 {
+    grid-column: span 3 / span 3;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    font-size: 14px;
+}
+.dl-2 {
+    grid-row-start: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dl-3 {
+    grid-row-start: 2;
+    text-align: left;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.dl-4 {
+    grid-row-start: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.dl-5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    font-weight: bold;
+
+}
+.link-download{
+    color: var(--light-blue);
+}
+.dl-6 {
+    grid-row-start: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dl-7 {
+    grid-row-start: 3;
+    text-align: left;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.dl-7-host{
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    color: var(--blue)
+}
+.dl-7-name{
+    font-size: 14px;
+    color: rgb(179, 179, 179);
+    
+}
+.dl-7-date{
+    font-size: 12px;
+    color: rgb(179, 179, 179);
+}
+.fa-google-drive,.fa-folder-open{
+    font-size: 40px;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+}

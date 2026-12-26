@@ -1,0 +1,133 @@
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*------------------------------------*/
+:root {
+    --yellow: #fff104;
+    --pink: #e94efc;
+    --purple: #704dfc;
+    --blue: #2e99fd;
+    --light-blue: #38f9d7;
+    --dark: #000e43;
+    --light: #eaebf8;
+    --black: #121212;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+ul,li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--light);
+}
+/*------------------------------------*/
+/* DOWNLOAD PAGE */
+/*------------------------------------*/
+body{
+    height: 100vh;
+}
+.top-header {
+    width: 100%;
+    height: 50vh;
+    background-size: cover;
+    background-position: 0 -300px;
+    border-bottom: solid 2px var(--purple);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.top-header-title{
+    font-size: 60px;
+}
+
+.top-info {
+    background: var(--black);
+    border: solid 2px var(--purple);
+    text-align: center;
+    width: 50%;
+    height: 50vh;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -30%;
+    /* ou transform: translate(-50%, -50%); */
+}
+
+.top-info-box{
+    width: 100%;
+    height: 5vh;
+    background: #0b0b0b;
+    border-bottom: 2px solid var(--purple);
+}
+.top-box-desc {
+    width: 100%;
+    height: 24.5vh;
+    margin-top: 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.register-title{
+    font-family: "Gameplay";
+    font-size: 18px;
+    letter-spacing: 2.5px;
+}
+form[action="register.php"] label {
+  display: block;
+}
+.register-label{
+    margin-bottom: 5px;
+    margin-top: 15px;
+    font-size: 12px;
+    color: grey;
+}
+.register-input{
+    width: 250px;
+    height: 2.5vh;
+    background: transparent;
+    border: none;
+    border-bottom: solid 1px var(--blue);
+}
+input::placeholder { 
+    color: rgb(55, 55, 55); 
+}
+.register-sex{
+    width: 250px;
+    height: 2.5vh;
+    background: transparent;
+}
+.register-submit{
+    margin-top: 20px;
+    padding: 20px 50px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(to bottom, var(--pink), var(--purple));
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    font-size: 12px;
+    transition: all ease 1s;
+}
+.register-submit:hover{
+        background: linear-gradient(to bottom, var(--purple), var(--pink));
+}
+.register-footer{
+    margin-top: 100px;
+    font-family: "Gameplay";
+    font-size: 18px;
+    letter-spacing: 2.5px;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+}

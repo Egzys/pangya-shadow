@@ -1,0 +1,223 @@
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*------------------------------------*/
+:root {
+    --yellow: #fff104;
+    --pink: #e94efc;
+    --purple: #704dfc;
+    --blue: #2e99fd;
+    --light-blue: #38f9d7;
+    --dark: #000e43;
+    --light: #eaebf8;
+    --black: #121212;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+ul,li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--light);
+}
+
+/*------------------------------------*/
+@font-face {
+    font-family: "Gameplay";
+    src: url(./assets/fonts/Gameplay.ttf);
+}
+
+/*------------------------------------*/
+body {
+    background: url(./assets/imgs/BG.jpg);
+    background-repeat: repeat;
+    background-size: 300px 300px;
+    color: var(--light);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/*------------------------------------*/
+.container-fluid {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+/*------------------------------------*/
+.top-menu {
+    width: 100%;
+    height: 8.5vh;
+    display: flex;
+    padding: 0 100px 0 100px;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(to bottom, #331e87, var(--purple));
+    position: fixed;
+    z-index: 1;
+}
+
+.top-menu-logo-resize {
+    max-width: 75px;
+}
+
+.top-menu-link {
+    display: inline;
+    margin: 25px;
+    color: var(--light);
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    font-size: 12px;
+    transition: all ease 1s;
+}
+
+.top-menu-link:hover,
+.top-menu-link:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 2px;
+    color: var(--light-blue);
+}
+
+/*------------------------------------*/
+.top-header {
+    padding: 0 500px 0 500px;
+    width: 100%;
+    height: 50vh;
+    background: url(./assets/imgs/header.jpg);
+    background-size: cover;
+    background-position: 0 -300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: solid 2px var(--purple);
+}
+
+.top-header-title {
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    font-size: 24px;
+}
+
+.top-header-btn {
+    margin-top: 15px;
+    background: linear-gradient(to bottom, var(--blue), var(--light-blue));
+    width: 50%;
+    height: 5vh;
+    border-radius: 20px;
+    color: var(--light);
+    font-family: "Gameplay";
+    font-size: 12px;
+    letter-spacing: 2.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 2s;
+}
+
+.top-header-btn:hover {
+    background: linear-gradient(to bottom, var(--light-blue), var(--blue));
+}
+
+.top-header-pic-resize {
+    max-width: 200px;
+}
+
+/*------------------------------------*/
+.top-info {
+    background: var(--black);
+    border: solid 2px var(--purple);
+    text-align: center;
+    width: 50%;
+    height: 30vh;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -30%;
+    /* ou transform: translate(-50%, -50%); */
+}
+
+.top-info-box {
+    width: 100%;
+    height: 5vh;
+    background: #0b0b0b;
+    border-bottom: 2px solid var(--purple);
+}
+
+.top-info-design {
+    width: 100%;
+    padding: 16px 24px;
+    font-size: 1.2rem;
+    color: var(--yellow);
+    transition: opacity 0.3s ease;
+}
+
+.top-info-design.fade {
+    opacity: 0;
+}
+
+.top-box-desc {
+    width: 100%;
+    height: 24.5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.top-box-title {
+    font-family: "Gameplay";
+    font-size: 14px;
+    letter-spacing: 2.5px;
+}
+
+.top-box-span {
+    font-family: "Gameplay";
+    font-size: 18px;
+    letter-spacing: 2.5px;
+    color: var(--pink);
+}
+
+/*------------------------------------*/
+footer {
+    position: absolute;
+    bottom: 0;
+    background: var(--black);
+    width: 100%;
+    height: 12.5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1075px 0 1075px;
+}
+
+.footer-logo-design {
+    max-width: 100px;
+}
+
+.footer-text {
+    color: rgb(142, 142, 142);
+}
+
+.pangyashadow {
+    font-family: "Gameplay";
+    font-size: 14px;
+    letter-spacing: 2.5px;
+    color: var(--light-blue);
+}
+
+.copyright,
+.allright {
+    font-size: 12px;
+}
