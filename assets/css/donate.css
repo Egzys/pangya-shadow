@@ -1,0 +1,220 @@
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*------------------------------------*/
+:root {
+    --yellow: #fff104;
+    --pink: #e94efc;
+    --purple: #704dfc;
+    --blue: #2e99fd;
+    --light-blue: #38f9d7;
+    --dark: #000e43;
+    --light: #eaebf8;
+    --black: #121212;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+ul,li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: var(--light);
+}
+/*------------------------------------*/
+/* DOWNLOAD PAGE */
+/*------------------------------------*/
+body{
+    height: 155vh;
+}
+.top-header {
+    width: 100%;
+    height: 50vh;
+    background-size: cover;
+    background-position: 0 -300px;
+    border-bottom: solid 2px var(--purple);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.top-header-title{
+    font-size: 60px;
+}
+
+.top-info {
+    background: var(--black);
+    border: solid 2px var(--purple);
+    text-align: center;
+    width: 50%;
+    height: 95vh;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    translate: -50% -4%;
+    /* ou transform: translate(-50%, -50%); */
+}
+
+.top-info-box{
+    width: 100%;
+    height: 5vh;
+    background: #0b0b0b;
+    border-bottom: 2px solid var(--purple);
+}
+.top-box-desc {
+    width: 100%;
+    height: 85vh;
+    /* margin-top: 125px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.donate-warning{
+    margin-top: 20px;
+}
+.donate-container{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 8px;
+}
+.donate-logo {
+    grid-column: span 4 / span 4;
+}
+.donate-logo-design{
+    margin-top: 20px;
+    max-width: 150px;
+}
+.donate-pic-chara {
+    grid-row: span 3 / span 3;
+    grid-row-start: 2;
+        /* display: flex;
+        align-items: end;
+        margin-bottom: 100px; */
+}
+.donate-pic-design{
+    max-width: 400px;
+
+}
+.donate-pic-1 {
+    grid-row-start: 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.donate-pic-2 {
+    grid-column-start: 2;
+    grid-row-start: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -250px;
+}
+
+.donate-pic-3 {
+    grid-column-start: 2;
+    grid-row-start: 4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -500px;
+}
+
+.donate-price-1 {
+    grid-column-start: 3;
+    grid-row-start: 2;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 24px;
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+}
+
+.donate-price-2 {
+    grid-column-start: 3;
+    grid-row-start: 3;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 24px;
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    
+    margin-top: -250px;
+}
+
+.donate-price-3 {
+    grid-column-start: 3;
+    grid-row-start: 4;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 24px;
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    
+    margin-top: -500px;
+}
+
+.donate-point-1 {
+    grid-column-start: 4;
+    grid-row-start: 2;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 24px;
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+}
+
+.donate-point-2 {
+    grid-column-start: 4;
+    grid-row-start: 3;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 24px;
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    
+    margin-top: -250px;
+}
+
+.donate-point-3 {
+    grid-column-start: 4;
+    grid-row-start: 4;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    font-size: 24px;
+    font-family: "Gameplay";
+    letter-spacing: 2.5px;
+    margin-top: -500px;
+}
+.guild-tuto-flag{
+    max-width: 20px;
+    margin-right: 10px;
+}
+.donate-proof{
+    margin-top: -150px;
+}
+.donate-thanks{
+    margin-top: 20px;
+}
+footer {
+    position: fixed;
+    bottom: 0;
+}
